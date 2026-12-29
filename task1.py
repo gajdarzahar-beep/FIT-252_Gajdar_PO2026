@@ -45,7 +45,6 @@ class MatrixLab:
 
     def transform_A(self):
         print("ПУНКТ 3. Преобразование элементов A")
-        # Одна строка кода: умножение на 2.5 и вычитание 5
         self.A = self.A * 2.5 - 5
         self.print_matrix(self.A, "Преобразованная матрица A (A * 2.5 - 5)")
         print(f"Минимальный элемент матрицы A: {self.A.min()}")
@@ -53,7 +52,6 @@ class MatrixLab:
 
     def create_matrix_B(self):
         print("ПУНКТ 4. Создание матрицы B")
-        # Генератор с фиксированным seed для воспроизводимости
         self.B = self.rng.integers(0, 10, size=(6, 3))
         self.print_matrix(self.B, "Матрица B (6x3), случайные числа из [0, 10)")
         print(f"Размерность матрицы B: {self.B.shape}")
