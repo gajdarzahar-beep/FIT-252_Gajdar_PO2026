@@ -151,7 +151,7 @@ class MatrixLab:
             print(f"  Ранг: {np.linalg.matrix_rank(mat)}")
             print(f"  Среднее значение элементов: {mat.mean():.6f}")
             cov = np.cov(mat)
-            self.print_matrix(cov, "  Ковариационная матрица")
+            self.print_matrix(cov, "Ковариационная матрица")
 
         idx = np.unravel_index(np.argmax(self.A_pow), self.A_pow.shape)
         print(f"\nИндексы максимального элемента в A^6: "
