@@ -88,6 +88,5 @@ def run():
     point4_indefinite_integral()
     point5_optimization()
 
-
 if __name__ == "__main__":
     run()
